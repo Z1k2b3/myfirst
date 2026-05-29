@@ -59,12 +59,12 @@ CREATE TABLE user (
    - 下载地址：https://ollama.com/download
    - 安装完成后启动服务
 
-2. 拉取模型：
+2. 控制台拉取模型：
 ```bash
 ollama pull qwen2.5:1.5b
 ```
 
-3. 启动 Ollama 服务：
+3. 控制台启动 Ollama 服务（软件已经启动可以不弄，弄了也没事）：
 ```bash
 ollama serve
 ```
